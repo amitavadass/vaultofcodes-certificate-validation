@@ -1,0 +1,50 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate Verifier | VaultofCodes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="background"></div>
+  
+  <header class="brand-header">
+    <img src="logo.png" alt="VaultofCodes Logo" class="brand-logo">
+    <h1 class="brand-title">Certificate Verifier</h1>
+  </header>
+
+  <main>
+    <div class="glass-container">
+      <div class="input-group">
+        <div class="floating-label">
+          <input id="identifier" type="text" required>
+          <label for="identifier"><i class="fas fa-envelope"></i> Email or Certificate ID</label>
+        </div>
+        <button onclick="verifyStudent()">
+          <span>Verify</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="result"></div>
+    <div class="spinner hidden"></div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <footer>
+    <p>© 2023 VaultofCodes. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
